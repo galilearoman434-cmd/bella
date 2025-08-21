@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre del Producto - BELLA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Sección del producto -->
+  <section class="rare-hero">
+    <div class="rare-content">
+
+      <!-- Info del producto -->
+      <div class="rare-info">
+        <h1>✨ Rare Beauty Liquid Blush ✨</h1>
+        <span class="rare-precio">₡ 10,700</span>
+        <p class="rare-descripcion">
+           💗 Este rubor líquido ultra pigmentado aporta un color natural con solo una gota.  
+            Se difumina como una nube y deja un acabado suave, radiante y fresco.
+        </p>
+        <p class="rare-detalles">
+          🎨 Color intenso y modulable<br>
+          💧 Textura ligera y fácil de difuminar<br>
+          🐰 Vegano y cruelty-free
+        </p>
+      </div>
+
+      <!-- Imagen del producto -->
+      <section class="producto-creativo">
+        <div class="product-image-large">
+          <img src="https://hibeautycr.com/cdn/shop/files/IMG-8824_860x.jpg?v=1697776611" alt="Rare Beauty Liquid Blush">
+        </div>
+      </section>
+
+  <!-- Botón para añadir al carrito -->
+  <div class="add-to-cart-btn-container">
+    <button class="add-to-cart-btn"
+      data-id="Rare Beauty Liquid Blush"          
+      data-name="Rare Beauty Liquid Blush" 
+      data-price="10700"                         
+      data-size="7.6g">
+      Añadir al Carrito
+    </button>
+  </div>
+   </section>
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

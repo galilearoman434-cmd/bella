@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer elf - BELLA</title>
+    <link rel="stylesheet" href="estilos.css"> 
+</head>
+<body>
+
+<!-- barra de navegacion -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+      </nav>
+  </header>
+
+<body>
+  <!-- informacion del producto -->
+  <section class="lip-pencil-page">
+    <div class="pencil-header">
+      <h1>🖍 Beauty Creations Wooden Lip Pencil</h1>
+      <span class="precio-lip">₡3,200</span>
+    </div>
+      <!-- Imagen del producto -->
+      <section class="producto-creativo">
+        <div class="product-image-large">
+          <img src="https://http2.mlstatic.com/D_Q_NP_662151-MLU76817852959_062024-O.webp" alt="Lip Pencil">
+       </div>
+      <!-- informacio del producto -->
+      <div class="lip-info">
+        <p class="descripcion">
+          ✨ <strong>Definí tus labios con precisión</strong> con este lápiz de textura cremosa y colores intensos.
+          Su fórmula duradera y suave lo hace perfecto para usar solo o combinar con tu labial favorito.
+        </p>
+
+        <div class="ingredientes-box">
+          <h3>🧪 Ingredientes clave:</h3>
+          <ul>
+            <li>Cera de abejas (Beeswax)</li>
+            <li>Óxidos de hierro (Iron Oxides)</li>
+            <li>Manteca de karité (Shea Butter)</li>
+            <li>Aceite mineral</li>
+            <li>Vitamina E (Tocopherol)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Botón para añadir al carrito -->
+        <div class="add-to-cart-btn-container">
+        <button class="add-to-cart-btn"
+          data-id="Beauty Creations Wooden Lip Pencil"          
+          data-name="Beauty Creations Wooden Lip Pencil" 
+          data-price="3200"                         
+          data-size="1.6g">                          
+          Añadir al Carrito
+        </button>
+      </div>
+    </section>
+
+    <!-- Botón pararegresar -->
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre del Producto - BELLA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Sección del producto -->
+  <section class="rare-hero">
+    <div class="rare-content">
+
+      <!-- Info del producto -->
+      <div class="rare-info">
+        <h1>✨Elf primer✨</h1>
+        <span class="rare-precio">₡9500</span>
+        <p class="rare-descripcion">
+          Este primer en gel transparente de <strong>e.l.f.</strong> ayuda a fijar el maquillaje, prepara y suaviza la piel, dejándola hidratada y con un acabado luminoso de larga duración.</p>
+        </p>
+        <p class="rare-detalles">
+          ✅ Difumina poros<br>
+          💄 Fija el maquillaje<br>
+          🌿 Ideal para todo tipo de piel
+        </p>
+      </div>
+
+      <!-- Imagen del producto -->
+      <section class="producto-detalle">
+      <div class="product-image-large"> <img src="https://i5.walmartimages.com/asr/ea35996a-1f0e-40dc-958e-1ab1cede24f7.9d17e0b37510703b23864092ee451ac2.jpeg" alt="Primer elf">
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón para añadir al carrito -->
+  <div class="add-to-cart-btn-container">
+    <button class="add-to-cart-btn"
+      data-id="ID_UNICO"
+      data-name="Primer elf"
+      data-price="9500"
+      data-size="24g">
+      Añadir al Carrito
+    </button>
+  </div>
+
+  <!-- Botón para regresar -->
+  <div class="boton-regresar">
+    <a href="productos.html">← Volver a Productos</a>
+  </div>
+
+  <!-- Notificación -->
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

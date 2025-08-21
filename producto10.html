@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer elf - BELLA</title>
+    <link rel="stylesheet" href="estilos.css"> 
+</head>
+<body>
+
+<!-- menu de opciones -->    
+  <header class="header">
+    <div class="logo">BELLA</div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+      </nav>
+  </header>
+
+<!-- espacios de estetica -->    
+    <p>     </p><br>
+  <p>     </p><br>
+<!-- informacion del producto -->    
+  <section class="rare-hero">
+    <div class="rare-content">
+      <div class="rare-info">
+        <h1>✨ Nivea Gel Facial ✨</h1>
+        <span class="rare-precio">₡5,000</span>
+        <p class="rare-descripcion">
+          NIVEA Gel Facial limpia profundamente, controla la grasa y deja la piel fresca y suave. Ideal para uso diario.
+        </p>
+        <p class="rare-detalles">
+          🌱 Producto vegano<br>
+          🐰 Libre de crueldad animal<br>
+          ✨ Ingredientes destacados: mica natural, glicerina vegetal, vitamina E
+        </p>
+      </div>
+      <!-- Imagen del producto -->    
+      <section class="producto-creativo">
+        <div class="product-image-large">
+        <img src="https://www.superaki.mx/cdn/shop/files/4005900942760_230523_690f777b-afbd-44a1-87b1-79fa46bfe4cd_300x300.jpg?v=1687206668" alt="nivea gel facial">
+      </div>
+   </div>
+   <!-- boton e informacion para agrgar al carrito-->    
+        <div class="add-to-cart-btn-container">
+        <button class="add-to-cart-btn"
+          data-id=" Nivea Gel Facial "          
+          data-name=" Nivea Gel Facial " 
+          data-price="5000"                         
+          data-size="200g">                          
+          Añadir al Carrito
+        </button>
+      </div>
+    </section>
+
+<!-- boton regresar-->    
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

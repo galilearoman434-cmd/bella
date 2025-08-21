@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bene tint - BELLA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Sección del producto -->
+  <section class="rare-hero">
+    <div class="rare-content">
+
+      <!-- Info del producto -->
+      <div class="rare-info">
+        <h1>✨ Benetint ✨</h1>
+        <span class="rare-precio">₡ 10,500</span>
+        <p class="rare-descripcion">
+          Benetint ofrece un color duradero y natural que se aplica fácilmente, dejando un acabado fresco y adaptable a todo tipo de piel.
+        </p>
+        <p class="rare-detalles">
+          🌸 Acabado natural y romántico<br>
+          💋 Ideal para labios y mejillas<br>
+          💧 Fórmula ligera de larga duración
+        </p>
+      </div>
+
+      <!-- Imagen del producto -->
+      <div class="product-image-large">
+        <img src="https://shopping-onboard.tallink.com/_next/image?url=http%3A%2F%2Fwwtll017.fleet.zone%3A28152%2Fimages%2Fprod%2FD%2F3%2F2%2F2%2FD322604F-ADB3-42B5-A9F7-DBD23E7C10AC_1_big.png&w=3840&q=80" alt="Benetint">
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón para añadir al carrito -->
+  <div class="add-to-cart-btn-container">
+    <button class="add-to-cart-btn"
+      data-id="Benetint"          
+      data-name="Benetint" 
+      data-price="10500"                         
+      data-size="15g">  
+      Añadir al Carrito
+    </button>
+  </div>
+
+  <!-- Botón para regresar -->
+  <div class="boton-regresar">
+    <a href="productos.html">← Volver a Productos</a>
+  </div>
+
+  <!-- Notificación -->
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

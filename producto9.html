@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer elf - BELLA</title>
+    <link rel="stylesheet" href="estilos.css"> 
+</head>
+<body>
+<!-- menu de opciones -->    
+
+  <header class="header">
+    <div class="logo">BELLA</div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+      </nav>
+  </header>
+<body>
+  <!-- espacios para estetica -->    
+    <p>     </p><br>
+  <p>     </p><br>
+<!-- Imagen del producto -->    
+<section class="producto-creativo">
+  <div class="product-image-large">
+      <img src="https://m.media-amazon.com/images/I/51Z1lC9UKeL._SL1000_.jpg" alt="Glow Reviver Lip Oil">
+    </div>
+<!-- informacion del producto -->    
+    <div class="producto-info">
+      <h2>Precio: ₡12.500</h2>
+      <p>
+        El <strong>Moisturizer</strong> de <strong>CeraVe</strong> combina ceramidas reparadoras, ácido hialurónico y petrolato emoliente, junto con tecnología MVE, para ofrecer hidratación profunda, barrera fortalecida y textura suave sin dejar sensación grasosa. Es ideal para piel seca o sensible, y apta para uso diario en cara y cuerpo.
+      </p>
+
+      <p>
+        💚 <strong>Vegano y libre de crueldad animal.</strong><br>
+        🧪 <strong>Ingredientes clave:</strong><br>
+        - Ácido hialurónico<br>
+        - Glicerina<br>
+        - Petrolatum<br>
+        - Dimeticona
+      </p>   
+    </div>
+    <!-- Iboton e informacion para agregar al carrito-->    
+  </section>
+        <div class="add-to-cart-btn-container">
+        <button class="add-to-cart-btn"
+          data-id="Moisturizer CeraVe"          
+          data-name="Moisturizer CeraVe" 
+          data-price="12500"                         
+          data-size="457g">                          
+          Añadir al Carrito
+        </button>
+      </div>
+    </section>
+
+<!-- boton para regresar -->    
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

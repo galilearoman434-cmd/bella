@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nombre del Producto - BELLA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Sección del producto -->
+  <section class="rare-hero">
+    <div class="rare-content">
+
+      <!-- Info del producto -->
+      <div class="rare-info">
+        <h1>✨Glow Reviver Lip Oil✨</h1>
+        <span class="rare-precio">₡ 7000</span>
+        <p class="rare-descripcion">
+          El <strong>Glow Reviver Lip Oil</strong> de <strong>e.l.f.</strong> es un aceite labial nutritivo con acabado brillante que hidrata, suaviza y da volumen natural a tus labios. Su fórmula ligera y no pegajosa brinda un brillo saludable durante todo el día.
+        </p>
+        <p class="rare-detalles">
+          💧 Hidrata intensamente<br>
+          ✨ Acabado brillante y jugoso<br>
+          🐰 Vegano y libre de crueldad
+        </p>
+      </div>
+
+      <!-- Imagen del producto -->
+      <div class="product-image-large">
+        <img src="https://millies.ie/cdn/shop/files/e.l.f.GlowReviverLipOiljamsession.jpg?v=1707914547&width=700" alt="Glow Reviver Lip Oil">
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón para añadir al carrito -->
+  <div class="add-to-cart-btn-container">
+    <button class="add-to-cart-btn"
+          data-id="Glow Reviver Lip Oil"          
+          data-name="Glow Reviver Lip Oil" 
+          data-price="7000"                         
+          data-size="7.6g">                          
+          Añadir al Carrito
+    </button>
+  </div>
+
+  <!-- Botón para regresar -->
+  <div class="boton-regresar">
+    <a href="productos.html">← Volver a Productos</a>
+  </div>
+
+  <!-- Notificación -->
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

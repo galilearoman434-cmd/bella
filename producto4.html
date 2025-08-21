@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer elf - BELLA</title>
+    <link rel="stylesheet" href="estilos.css"> 
+</head>
+<body>
+
+<!--Barra de funciones-->
+  <header class="header">
+    <div class="logo">BELLA</div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+      </nav>
+  </header>
+
+<!-- informacion del producto-->
+<body>
+  <section class="rare-hero">
+    <div class="rare-content">
+      <div class="rare-info">
+        <h1>✨ Rare Beauty Liquid Highlighter ✨</h1>
+        <span class="rare-precio">₡9,500</span>
+        <p class="rare-descripcion">
+          Ilumina tu piel con este <strong>resplandor líquido</strong> que refleja luz natural y deja un acabado radiante.
+          Su fórmula ligera se difumina fácilmente y se adapta a todo tipo de piel. Ideal para resaltar mejillas, cejas y clavículas.
+        </p>
+        <p class="rare-detalles">
+          🌱 Producto vegano<br>
+          🐰 Libre de crueldad animal<br>
+          ✨ Ingredientes destacados: mica natural, glicerina vegetal, vitamina E
+        </p>
+      </div>
+      <!-- imagen del producto-->
+    <section class="producto-creativo">
+      <div class="product-image-large">
+        <img src="https://i5.walmartimages.com/seo/Rare-Beauty-Positive-Light-Liquid-Luminizer-Transcend-Rose-Gold_6a95c62f-aa1f-4f74-b826-d79cd106bc98.31220ef44da9a25115e9ee52e0c3aba4.jpeg" alt="Rare Beauty Highlighter">
+      </div>
+    </div>
+  </section>
+    <!-- infomacion para que el carrito funcione adecuadamente-->
+ <div class="add-to-cart-btn-container">
+        <button class="add-to-cart-btn"
+          data-id="Rare Beauty Highlighter"          
+          data-name="Rare Beauty Highlighter" 
+          data-price="9500"                         
+          data-size="15g">   
+          <!-- boton añadir el carrito-->                       
+          Añadir al Carrito
+        </button>
+      </div>
+    </section>
+
+    <!-- Boton para regresar-->
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+  <!-- notificacion de que el producto fue añadiso correctamente al carrito -->
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

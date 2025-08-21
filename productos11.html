@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixi Blush - BELLA</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="header">
+    <div class="logo">BELLA</div>
+    <nav>
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="Contacto.html">Contacto</a>
+      <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <!-- Sección del producto -->
+  <section class="rare-hero">
+    <div class="rare-content">
+
+      <!-- Info del producto -->
+      <div class="rare-info">
+        <h1>✨ Pixi Blush ✨</h1>
+        <span class="rare-precio">₡ 16,000</span>
+        <p class="rare-descripcion">
+          Rubor en barra cremoso y multifuncional que aporta color natural y luminoso al instante. Enriquecido con ginseng, aloe y frutas para hidratar mientras embellece. Fácil de aplicar, difuminar y llevar contigo. Ideal para mejillas, labios y párpados. ¡Brilla de forma natural todo el día!
+        </p>
+        <p class="rare-detalles">
+          💖 Color natural y luminoso<br>
+          ✨ Textura suave y fácil de difuminar<br>
+          🌿 Enriquecido con ingredientes botánicos
+        </p>
+      </div>
+
+      <!-- Imagen del producto -->
+      <div class="product-image-large">
+        <img src="https://images-static.nykaa.com/media/catalog/product/9/0/90c141bPIXIX00000122_8.jpg?tr=w-500" alt="Pixi blush">
+      </div>
+    </div>
+  </section>
+
+  <!-- Botón para añadir al carrito -->
+  <div class="add-to-cart-btn-container">
+    <button class="add-to-cart-btn"
+      data-id="Pixi Blush"          
+      data-name="Pixi Blush" 
+      data-price="16000"                         
+      data-size="19g">  
+      Añadir al Carrito
+    </button>
+  </div>
+
+  <!-- Botón para regresar -->
+
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <!-- Notificación -->
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

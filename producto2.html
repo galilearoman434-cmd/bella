@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primer elf - BELLA</title>
+    <link rel="stylesheet" href="estilos.css"> 
+</head>
+<body>
+
+<!-- barra de funciones-->
+  <header class="header">
+    <div class="logo">BELLA</div>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="Contacto.html">Contacto</a>
+        <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+      </nav>
+  </header>
+  <!-- espacios para estetica -->
+  <p>     </p><br>
+  <p>     </p><br>
+  <p>     </p><br>
+  <p>     </p><br>
+
+  <!-- informacion del producto-->
+  <section class="producto-detalle-flex">
+  <h1 class="revista-titulo">✨Maybelline Lifter Gloss✨</h1>
+  <h2 class="revista-precio">₡8.500</h2>
+<!-- imagen del producto-->
+  <div class="detalle-contenido">
+    <div class="product-image-large">
+      <img src="https://bellisima.mx/cdn/shop/files/topaz2_1200x.jpg?v=1702320994" alt="Maybelline Lifter Gloss">
+    </div>
+
+    <div class="revista-descripcion">
+      <div class="columna">
+        <p><strong>¡Transforma tus labios!</strong> El <em>Lifter Gloss</em> de Maybelline aporta un brillo voluminoso con ácido hialurónico para hidratar intensamente y dar un efecto lifting inmediato.</p>
+        <p>Su aplicador XL cubre en una sola pasada, brindando comodidad y estilo. Ideal para cualquier ocasión, de día o de noche.</p>
+      </div>
+      <div class="columna">
+        <p><strong>Beneficios:</strong><br>
+        ✨ Acabado ultra brillante<br>
+        💧 Hidratación profunda<br>
+        👄 Labios más definidos<br>
+        🐰 Libre de crueldad animal</p>
+
+        <p><strong>Ingredientes principales:</strong><br>
+        - Ácido hialurónico<br>
+        - Glicerina<br>
+        - Polímeros flexibles</p>
+      </div>
+    </div>
+  </div>
+
+        <div class="add-to-cart-btn-container">
+        <button class="add-to-cart-btn"
+          data-id="Maybelline lifter gloss"          
+          data-name="Maybelline lifter gloss" 
+          data-price="8500"                         
+          data-size="5.4g">                          
+          Añadir al Carrito
+        </button>
+      </div>
+    </section>
+    <div class="boton-regresar">
+      <a href="productos.html">← Volver a Productos</a>
+    </div>
+  </main>
+
+  <div id="notification" class="notification-hidden"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

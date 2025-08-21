@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Carrito de Compras</title>
+    <link rel="stylesheet" href="estilos.css"> </head>
+<body>
+<!--barra de funciones --> 
+    <header class="header">
+        <div class="logo">BELLA</div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="Contacto.html">Contacto</a>
+            <a href="cart.html" id="view-cart">Carrito (<span id="cart-item-count">0</span>)</a>
+        </nav>
+    </header>
+     <!--detalles de los productos -->  
+    <main>
+        <section id="cart-section" class="section-active">
+            <h2>Carrito de Compras</h2>
+            <div class="cart-items-container">
+                <div class="cart-header">
+                    <div class="cart-col product-col">PRODUCTO</div>
+                    <div class="cart-col price-col">PRECIO</div>
+                    <div class="cart-col quantity-col">CANTIDAD</div>
+                    <div class="cart-col total-col">TOTAL</div>
+                </div>
+                <div id="cart-items">
+                    <p id="empty-cart-message">Tu carrito está vacío.</p>
+                </div>
+            </div>
+            <!--anadir nota al pedido -->
+            <div class="cart-summary">
+                <div class="order-note">
+                    <label for="order-note-input">Agregar nota de pedido</label>
+                    <textarea id="order-note-input" placeholder="¿Cómo podemos ayudarte?"></textarea>
+                </div>
+                <!--costo del producto -->
+                <div class="subtotal-info">
+                    <span class="subtotal-label">SUBTOTAL:</span>
+                    <span class="subtotal-amount" id="cart-subtotal">₡ 0</span>
+                    <p class="tax-info">Impuesto incluido y envío calculado al finalizar la compra</p>
+                </div>
+            </div>
+            <button id="checkout-btn" class="checkout-button" disabled>Finalizar compra</button>
+        </section>
+    </main>
+<!-- notificacion de que el producto ha sido comprado-->
+    <div id="notification" class="notification-hidden"></div>
+<!-- factura -->
+    <div id="payment-modal" class="modal-hidden">
+        <div class="modal-content">
+            <h3>Instrucciones para Pagar</h3>
+            <p>Para completar tu compra, por favor realiza una transferencia o SINPE Móvil con los siguientes detalles:</p>
+            <ul>
+                <li><strong>Nombre del Beneficiario:</strong> Milena Calderon Guevara</li>
+                <li><strong>Monto de la Transferencia:</strong> <span id="payment-amount">₡ 0</span></li>
+                <li><strong>Número SINPE Móvil:</strong> 84483610</li>
+            </ul>
+            <p>Una vez realizada la transferencia, por favor envíanos un comprobante al WhatsApp para confirmar tu pedido. ¡Gracias por tu compra!</p>
+            <button id="close-payment-modal">Entendido</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
